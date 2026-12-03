@@ -1,12 +1,12 @@
 {
  "schema_version": 3,
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "note": "Mil Wizard rate packs. Served to the app at DATA_PACK_URL. See README.md.",
  "packs": [
   {
    "pack_id": "2026",
    "schema_version": 3,
-   "generated": "2026-12-02",
+   "generated": "2026-12-03",
    "effective": {
     "military_pay_start": "2026-01-01"
    },
@@ -934,30 +934,30 @@
      "id": "cefip",
      "label": "Enlisted flyer incentive pay (CSIP / CEFIP)",
      "kind": "cefip",
-     "hint": "By service and years of aviation service \u2014 enter your LES amount"
+     "hint": "By service and years of aviation service — enter your LES amount"
     },
     {
      "id": "hdip_crew",
-     "label": "HDIP \u2014 flying, aircrew (non-AvIP)",
+     "label": "HDIP — flying, aircrew (non-AvIP)",
      "def": null,
-     "hint": "Up to $250/mo by grade \u2014 enter your LES amount"
+     "hint": "Up to $250/mo by grade — enter your LES amount"
     },
     {
      "id": "hdip_noncrew",
-     "label": "HDIP \u2014 flying, non-crewmember",
+     "label": "HDIP — flying, non-crewmember",
      "def": 150
     },
     {
      "id": "para",
      "label": "Parachute duty (static line)",
      "def": 150,
-     "hint": "Army rate temporarily higher through 2029 \u2014 verify on LES"
+     "hint": "Army rate temporarily higher through 2029 — verify on LES"
     },
     {
      "id": "halo",
      "label": "Parachute duty (MFF / HALO)",
      "def": 225,
-     "hint": "Recent NDAA raised some MFF rates \u2014 verify on LES"
+     "hint": "Recent NDAA raised some MFF rates — verify on LES"
     },
     {
      "id": "demo",
@@ -973,37 +973,37 @@
      "id": "dive",
      "label": "Diving duty",
      "def": null,
-     "hint": "Up to $240 officer / $340 enlisted \u2014 enter your LES amount"
+     "hint": "Up to $240 officer / $340 enlisted — enter your LES amount"
     },
     {
      "id": "sub",
      "label": "Submarine duty",
      "def": null,
-     "hint": "By grade and YOS \u2014 enter your LES amount"
+     "hint": "By grade and YOS — enter your LES amount"
     },
     {
      "id": "seapay",
      "label": "Career sea pay",
      "def": null,
-     "hint": "By grade and cumulative sea years \u2014 roughly $60\u2013$805/mo, tables vary by service. Enter your LES amount"
+     "hint": "By grade and cumulative sea years — roughly $60–$805/mo, tables vary by service. Enter your LES amount"
     },
     {
      "id": "seaprem",
      "label": "Career sea pay premium",
      "def": 200,
-     "hint": "After 36 consecutive months of sea duty. Officers O1\u2013O6 draw $100 \u2014 edit the amount"
+     "hint": "After 36 consecutive months of sea duty. Officers O1–O6 draw $100 — edit the amount"
     },
     {
      "id": "flpb",
      "label": "Foreign language proficiency",
      "def": null,
-     "hint": "By language/level \u2014 enter your LES amount"
+     "hint": "By language/level — enter your LES amount"
     },
     {
      "id": "sdap",
      "label": "Special duty assignment pay",
      "def": null,
-     "hint": "SD-1 to SD-6 \u2014 enter your LES amount"
+     "hint": "SD-1 to SD-6 — enter your LES amount"
     },
     {
      "id": "custom",
@@ -1132,7 +1132,7 @@
     "auto_start_days": 60,
     "start_yos": 2,
     "end_yos": 26,
-    "src": "5 U.S.C. 8440e(e)(3); 5 CFR 1600.19 \u2014 automatic 1% from 60 days, match from 2 yrs + 1 day, both end at 26 YOS"
+    "src": "5 U.S.C. 8440e(e)(3); 5 CFR 1600.19 — automatic 1% from 60 days, match from 2 yrs + 1 day, both end at 26 YOS"
    },
    "tsp_limits": {
     "elective": 24500,
@@ -1151,18 +1151,18 @@
     "discount_daily": 13.65,
     "standard_daily": 18,
     "as_of": "2026-01-01",
-    "src": "OUSD(C) Food Service Charges memo eff. 2026-01-01 \u2014 discount rate B $3.35 / L $5.55 / D $4.75 = $13.65; charged to ESM/EUM members (DoDD 1418.05, JTR 020315)"
+    "src": "OUSD(C) Food Service Charges memo eff. 2026-01-01 — discount rate B $3.35 / L $5.55 / D $4.75 = $13.65; charged to ESM/EUM members (DoDD 1418.05, JTR 020315)"
    },
    "fsa": {
     "monthly": 300,
     "daily": 10,
     "min_days": 30,
-    "src": "37 U.S.C. 427 as amended by the FY2026 NDAA \u2014 $300/mo eff. 2026-01-01 (was $250 since 2003); prorated $10/day, the 31st unpaid; payable once the separation exceeds 30 continuous days and then back to the day of departure (DoD FMR Vol 7A Ch 27 Table 27-1)"
+    "src": "37 U.S.C. 427 as amended by the FY2026 NDAA — $300/mo eff. 2026-01-01 (was $250 since 2003); prorated $10/day, the 31st unpaid; payable once the separation exceeds 30 continuous days and then back to the day of departure (DoD FMR Vol 7A Ch 27 Table 27-1)"
    },
    "hfp_idp": {
     "monthly": 225,
     "daily": 7.5,
-    "src": "37 U.S.C. 310; DoD FMR Vol 7A Ch 10 \u2014 HFP $225 for any month with exposure, IDP prorated at $7.50/day"
+    "src": "37 U.S.C. 310; DoD FMR Vol 7A Ch 10 — HFP $225 for any month with exposure, IDP prorated at $7.50/day"
    },
    "hdp_l": {
     "tiers": [
@@ -1170,7 +1170,7 @@
      100,
      150
     ],
-    "src": "37 U.S.C. 352; DoD FMR Vol 7A Ch 17 \u2014 $50/$100/$150 by designated location"
+    "src": "37 U.S.C. 352; DoD FMR Vol 7A Ch 17 — $50/$100/$150 by designated location"
    },
    "afrh": {
     "monthly": 0.5,
@@ -1181,7 +1181,7 @@
      "USMC",
      "USSF"
     ],
-    "src": "24 U.S.C. 419 \u2014 $0.50/mo from enlisted, warrant, and limited-duty officers of the Armed Forces Retirement Home services; Coast Guard is not assessed"
+    "src": "24 U.S.C. 419 — $0.50/mo from enlisted, warrant, and limited-duty officers of the Armed Forces Retirement Home services; Coast Guard is not assessed"
    },
    "tdp": {
     "as_of": "2026-03-01",
@@ -1193,7 +1193,7 @@
      "single": 11.72,
      "family": 30.47
     },
-    "src": "TRICARE Dental Program premiums eff. 2026-03-01 through 2027-02-28 (United Concordia; tricare.mil/costs) \u2014 by sponsor grade, one family member vs two or more; paid by payroll allotment a month ahead. Active-duty families pay NO enrollment fee for TRICARE Prime or Select."
+    "src": "TRICARE Dental Program premiums eff. 2026-03-01 through 2027-02-28 (United Concordia; tricare.mil/costs) — by sponsor grade, one family member vs two or more; paid by payroll allotment a month ahead. Active-duty families pay NO enrollment fee for TRICARE Prime or Select."
    },
    "fsgli": {
     "max": 100000,
@@ -1229,7 +1229,7 @@
       "rate": 4
      }
     ],
-    "src": "VA Insurance Service FSGLI premium table eff. 2025-07-01 ($0.40\u2013$4.00 per $10,000 by spouse age); children $10,000 at no cost"
+    "src": "VA Insurance Service FSGLI premium table eff. 2025-07-01 ($0.40–$4.00 per $10,000 by spouse age); children $10,000 at no cost"
    },
    "cz": {
     "officer_cap_note": "Officers exclude up to the senior-enlisted (E-9 max) monthly basic pay plus HFP/IDP; enlisted and warrant exclude all pay earned in the zone",
@@ -1323,58 +1323,58 @@
      "add_12up": 0.35,
      "add_under12": 0.25
     },
-    "src": "JTR 0507 (TLA) \u2014 locality per diem \u00d7 family-size percentage; no daily cap; 60 days on arrival, 10 on departure, in 15-day increments"
+    "src": "JTR 0507 (TLA) — locality per diem × family-size percentage; no daily cap; 60 days on arrival, 10 on departure, in 15-day increments"
    },
    "ppm": {
     "incentive_pct": 1,
     "advance_pct": 0.6,
     "withholding_pct": 0.22,
-    "src": "JTR 051502 \u2014 100% of the Government Constructed Cost for moves after 2025-09-30 (the 130% authority expired); advance up to 60%; DFAS withholds 22% federal on the taxable excess of incentive over receipted expenses"
+    "src": "JTR 051502 — 100% of the Government Constructed Cost for moves after 2025-09-30 (the 130% authority expired); advance up to 60%; DFAS withholds 22% federal on the taxable excess of incentive over receipted expenses"
    },
    "leave": {
     "accrual_per_month": 2.5,
     "use_lose_cap": 60,
     "sell_career_cap": 60,
-    "src": "10 U.S.C. 701 \u2014 2.5 days per month; carryover above 60 days is lost at fiscal year end unless SLA applies; 60 days of leave may be sold in a career, at basic pay only"
+    "src": "10 U.S.C. 701 — 2.5 days per month; carryover above 60 days is lost at fiscal year end unless SLA applies; 60 days of leave may be sold in a career, at basic pay only"
    },
    "retirement": {
     "high3_mult": 0.025,
     "brs_mult": 0.02,
     "min_yos": 20,
-    "src": "10 U.S.C. 1401/1407/1409 \u2014 2.5% (High-3) or 2.0% (BRS) per year of service \u00d7 high-36 average basic pay; retired pay from the first day after 20 years, no age gate"
+    "src": "10 U.S.C. 1401/1407/1409 — 2.5% (High-3) or 2.0% (BRS) per year of service × high-36 average basic pay; retired pay from the first day after 20 years, no age gate"
    },
    "per_diem_ie": {
     "conus": 5,
     "oconus_reduced": 3.5,
-    "src": "JTR 020304-F \u2014 incidental expense $5 CONUS; $3.50 OCONUS when lodged in government quarters on a U.S. installation; none under field conditions or aboard ship"
+    "src": "JTR 020304-F — incidental expense $5 CONUS; $3.50 OCONUS when lodged in government quarters on a U.S. installation; none under field conditions or aboard ship"
    },
    "sdp": {
     "rate": 0.1,
     "max": 10000,
     "min_days": 30,
     "tail_days": 90,
-    "src": "10 U.S.C. 1035; DoD FMR Vol 7A Ch 51 \u2014 Savings Deposit Program: 10% a year, compounded quarterly, on up to $10,000, after 30 consecutive days in a designated combat zone/direct-support area drawing HFP/IDP; interest runs 90 days past return and is taxable"
+    "src": "10 U.S.C. 1035; DoD FMR Vol 7A Ch 51 — Savings Deposit Program: 10% a year, compounded quarterly, on up to $10,000, after 30 consecutive days in a designated combat zone/direct-support area drawing HFP/IDP; interest runs 90 days past return and is taxable"
    },
    "idp_rules": {
     "daily": 7.5,
     "monthly_cap": 225,
     "skip_31st": true,
-    "src": "DoD FMR Vol 7A Ch 10 \u00b62.2 (Oct 2024) \u2014 IDP prorated $7.50/day to $225; the 31st is never a paid day for members on active duty 30+ days; HFP is the full $225 for any month with a certified hostile-fire event"
+    "src": "DoD FMR Vol 7A Ch 10 ¶2.2 (Oct 2024) — IDP prorated $7.50/day to $225; the 31st is never a paid day for members on active duty 30+ days; HFP is the full $225 for any month with a certified hostile-fire event"
    },
    "hdpl_rules": {
     "min_consecutive_days": 30,
     "cap_with_idp": 100,
     "combined_cap": 325,
-    "src": "DoD FMR Vol 7A Ch 17 \u00b62.1.4, \u00b63.1 (Dec 2024) \u2014 TDY/deployed HDP-L starts on the 31st consecutive day, retroactive to arrival; maximum $100 in any month HFP/IDP is paid; HDP-L + HFP/IDP \u2264 $325"
+    "src": "DoD FMR Vol 7A Ch 17 ¶2.1.4, ¶3.1 (Dec 2024) — TDY/deployed HDP-L starts on the 31st consecutive day, retroactive to arrival; maximum $100 in any month HFP/IDP is paid; HDP-L + HFP/IDP ≤ $325"
    },
    "deploy_zones": {
     "as_of": "2025-09-23",
-    "src": "IDP: DoD FMR Vol 7A Ch 10 Table 10-1 (incl. Red Sea/Gulf of Aden/Bab-al-Mandeb Oct 2023, Gaza/Israel seas Mar 2023, Ukraine Apr 2022). CZ: IRS Pub 3 (2025) / FMR Ch 44; EO 12744, 13239, 13119; P.L. 115-97 \u00a711026. HDP-L: DFAS HDP-L table updated 2025-09-23 (Kuwait $100 from Sep 2025).",
+    "src": "IDP: DoD FMR Vol 7A Ch 10 Table 10-1 (incl. Red Sea/Gulf of Aden/Bab-al-Mandeb Oct 2023, Gaza/Israel seas Mar 2023, Ukraine Apr 2022). CZ: IRS Pub 3 (2025) / FMR Ch 44; EO 12744, 13239, 13119; P.L. 115-97 §11026. HDP-L: DFAS HDP-L table updated 2025-09-23 (Kuwait $100 from Sep 2025).",
     "list": [
      {
       "k": "kuwait",
       "g": "Arabian Peninsula (EO 12744)",
-      "label": "Kuwait \u2014 Arifjan, Buehring, Ali Al Salem",
+      "label": "Kuwait — Arifjan, Buehring, Ali Al Salem",
       "oc": "KUWAIT",
       "idp": false,
       "cz": "eo",
@@ -1384,7 +1384,7 @@
      {
       "k": "bahrain",
       "g": "Arabian Peninsula (EO 12744)",
-      "label": "Bahrain \u2014 NSA Bahrain",
+      "label": "Bahrain — NSA Bahrain",
       "oc": "BAHRAIN",
       "idp": false,
       "cz": "eo",
@@ -1393,7 +1393,7 @@
      {
       "k": "qatar",
       "g": "Arabian Peninsula (EO 12744)",
-      "label": "Qatar \u2014 Al Udeid AB",
+      "label": "Qatar — Al Udeid AB",
       "oc": "QATAR",
       "idp": false,
       "cz": "eo",
@@ -1402,7 +1402,7 @@
      {
       "k": "uae",
       "g": "Arabian Peninsula (EO 12744)",
-      "label": "UAE \u2014 Al Dhafra, Fujairah, Jebel Ali",
+      "label": "UAE — Al Dhafra, Fujairah, Jebel Ali",
       "oc": "UNITED ARAB EMIRATES",
       "idp": false,
       "cz": "eo",
@@ -1411,7 +1411,7 @@
      {
       "k": "oman",
       "g": "Arabian Peninsula (EO 12744)",
-      "label": "Oman \u2014 Duqm, Thumrait, Masirah",
+      "label": "Oman — Duqm, Thumrait, Masirah",
       "oc": "OMAN",
       "idp": false,
       "cz": "eo",
@@ -1420,7 +1420,7 @@
      {
       "k": "saudi",
       "g": "Arabian Peninsula (EO 12744)",
-      "label": "Saudi Arabia \u2014 Prince Sultan AB",
+      "label": "Saudi Arabia — Prince Sultan AB",
       "oc": "SAUDI ARABIA",
       "idp": true,
       "cz": "eo",
@@ -1429,7 +1429,7 @@
      {
       "k": "iraq",
       "g": "Arabian Peninsula (EO 12744)",
-      "label": "Iraq \u2014 Erbil, Al Asad, Baghdad",
+      "label": "Iraq — Erbil, Al Asad, Baghdad",
       "oc": "IRAQ",
       "idp": true,
       "cz": "eo",
@@ -1438,7 +1438,7 @@
      {
       "k": "sea_gulf",
       "g": "Arabian Peninsula (EO 12744)",
-      "label": "At sea \u2014 Persian Gulf, Gulf of Oman, Arabian Sea",
+      "label": "At sea — Persian Gulf, Gulf of Oman, Arabian Sea",
       "oc": "",
       "idp": false,
       "cz": "eo",
@@ -1449,7 +1449,7 @@
      {
       "k": "sea_red",
       "g": "Arabian Peninsula (EO 12744)",
-      "label": "At sea \u2014 Red Sea, Gulf of Aden, Bab-al-Mandeb",
+      "label": "At sea — Red Sea, Gulf of Aden, Bab-al-Mandeb",
       "oc": "",
       "idp": true,
       "cz": "eo",
@@ -1460,7 +1460,7 @@
      {
       "k": "sinai",
       "g": "Sinai (P.L. 115-97)",
-      "label": "Egypt \u2014 Sinai Peninsula (MFO)",
+      "label": "Egypt — Sinai Peninsula (MFO)",
       "oc": "EGYPT",
       "idp": true,
       "cz": "qhda",
@@ -1469,7 +1469,7 @@
      {
       "k": "jordan",
       "g": "Direct support (with IDP)",
-      "label": "Jordan \u2014 Muwaffaq Salti, Tower 22",
+      "label": "Jordan — Muwaffaq Salti, Tower 22",
       "oc": "JORDAN",
       "idp": true,
       "cz": "ds",
@@ -1487,7 +1487,7 @@
      {
       "k": "djibouti",
       "g": "Direct support (with IDP)",
-      "label": "Djibouti \u2014 Camp Lemonnier",
+      "label": "Djibouti — Camp Lemonnier",
       "oc": "DJIBOUTI",
       "idp": true,
       "cz": "ds",
@@ -1532,12 +1532,12 @@
      {
       "k": "incirlik",
       "g": "Direct support (with IDP)",
-      "label": "Turkey \u2014 Incirlik AB",
+      "label": "Turkey — Incirlik AB",
       "oc": "TURKEY",
       "idp": true,
       "cz": "ds",
       "hdpl": 100,
-      "note": "Direct support east of 33.51\u00b0E; Izmir is excluded from IDP."
+      "note": "Direct support east of 33.51°E; Izmir is excluded from IDP."
      },
      {
       "k": "pakistan",
@@ -1551,7 +1551,7 @@
      {
       "k": "sea_som",
       "g": "Direct support (with IDP)",
-      "label": "At sea \u2014 Somalia Basin",
+      "label": "At sea — Somalia Basin",
       "oc": "",
       "idp": true,
       "cz": "ds",
@@ -1570,7 +1570,7 @@
      {
       "k": "kosovo",
       "g": "Kosovo (EO 13119)",
-      "label": "Kosovo \u2014 Camp Bondsteel",
+      "label": "Kosovo — Camp Bondsteel",
       "oc": "KOSOVO",
       "idp": true,
       "cz": "eo",
@@ -1597,7 +1597,7 @@
      {
       "k": "kenya",
       "g": "IDP, no tax exclusion",
-      "label": "Kenya \u2014 Manda Bay",
+      "label": "Kenya — Manda Bay",
       "oc": "KENYA",
       "idp": true,
       "cz": "",
@@ -1615,7 +1615,7 @@
      {
       "k": "mindanao",
       "g": "IDP, no tax exclusion",
-      "label": "Philippines \u2014 Mindanao / Sulu",
+      "label": "Philippines — Mindanao / Sulu",
       "oc": "PHILIPPINES",
       "idp": true,
       "cz": "",
@@ -1624,7 +1624,7 @@
      {
       "k": "gtmo",
       "g": "IDP, no tax exclusion",
-      "label": "Cuba \u2014 JTF Guantanamo",
+      "label": "Cuba — JTF Guantanamo",
       "oc": "CUBA",
       "idp": true,
       "cz": "",
@@ -1634,7 +1634,7 @@
      {
       "k": "sea_med",
       "g": "IDP, no tax exclusion",
-      "label": "At sea \u2014 Mediterranean (North African coast area)",
+      "label": "At sea — Mediterranean (North African coast area)",
       "oc": "",
       "idp": true,
       "cz": "",
@@ -1644,7 +1644,7 @@
      {
       "k": "korea1",
       "g": "Hardship only",
-      "label": "Korea \u2014 Area I (Camp Casey, DMZ)",
+      "label": "Korea — Area I (Camp Casey, DMZ)",
       "oc": "KOREA, SOUTH",
       "idp": false,
       "cz": "",
@@ -1653,7 +1653,7 @@
      {
       "k": "korea",
       "g": "Hardship only",
-      "label": "Korea \u2014 other (Humphreys, Osan: $0)",
+      "label": "Korea — other (Humphreys, Osan: $0)",
       "oc": "KOREA, SOUTH",
       "idp": false,
       "cz": "",
@@ -1663,7 +1663,7 @@
      {
       "k": "honduras",
       "g": "Hardship only",
-      "label": "Honduras \u2014 Soto Cano",
+      "label": "Honduras — Soto Cano",
       "oc": "HONDURAS",
       "idp": false,
       "cz": "",
@@ -1672,7 +1672,7 @@
      {
       "k": "greenland",
       "g": "Hardship only",
-      "label": "Greenland \u2014 Pituffik SB",
+      "label": "Greenland — Pituffik SB",
       "oc": "GREENLAND",
       "idp": false,
       "cz": "",
@@ -1690,7 +1690,7 @@
      {
       "k": "iceland",
       "g": "Hardship only",
-      "label": "Iceland \u2014 Keflavik",
+      "label": "Iceland — Keflavik",
       "oc": "ICELAND",
       "idp": false,
       "cz": "",
@@ -1699,7 +1699,7 @@
      {
       "k": "romania",
       "g": "Hardship only",
-      "label": "Romania \u2014 MK AB",
+      "label": "Romania — MK AB",
       "oc": "ROMANIA",
       "idp": false,
       "cz": "",
@@ -1744,7 +1744,7 @@
      {
       "k": "italy",
       "g": "No designation",
-      "label": "Italy \u2014 Sigonella, Aviano, Naples",
+      "label": "Italy — Sigonella, Aviano, Naples",
       "oc": "ITALY",
       "idp": false,
       "cz": "",
@@ -1753,7 +1753,7 @@
      {
       "k": "spain",
       "g": "No designation",
-      "label": "Spain \u2014 Rota",
+      "label": "Spain — Rota",
       "oc": "SPAIN",
       "idp": false,
       "cz": "",
@@ -1780,7 +1780,7 @@
      {
       "k": "australia",
       "g": "No designation",
-      "label": "Australia \u2014 Darwin",
+      "label": "Australia — Darwin",
       "oc": "AUSTRALIA",
       "idp": false,
       "cz": "",
@@ -1789,7 +1789,7 @@
      {
       "k": "sea_other",
       "g": "No designation",
-      "label": "At sea \u2014 Western Pacific / Atlantic / other",
+      "label": "At sea — Western Pacific / Atlantic / other",
       "oc": "",
       "idp": false,
       "cz": "",
@@ -2246,8 +2246,8 @@
     }
    },
    "oconus_mie": {
-    "as_of": "2026-11-01",
-    "source": "DTMO OCONUS per diem supplement (travel.dod.mil), eff. 01 Nov 2026",
+    "as_of": "2026-12-01",
+    "source": "DTMO OCONUS per diem supplement (travel.dod.mil), eff. 01 Dec 2026",
     "countries": {
      "AFGHANISTAN": [
       [
@@ -2626,7 +2626,7 @@
      "ALGERIA": [
       [
        "ALGIERS",
-       118
+       114
       ],
       [
        "[OTHER]",
@@ -2718,11 +2718,11 @@
      "ARMENIA": [
       [
        "YEREVAN",
-       98
+       101
       ],
       [
        "[OTHER]",
-       98
+       101
       ]
      ],
      "ARUBA": [
@@ -2744,67 +2744,67 @@
      "AUSTRALIA": [
       [
        "ADELAIDE",
-       114
+       109
       ],
       [
        "BENDIGO",
-       123
+       116
       ],
       [
        "BRISBANE",
-       133
+       126
       ],
       [
        "BROOME",
-       127
+       120
       ],
       [
        "CAIRNS",
-       130
+       123
       ],
       [
        "CANBERRA",
-       115
+       109
       ],
       [
        "DARWIN, NORTHERN TERRITORY",
-       124
+       117
       ],
       [
        "EXMOUTH",
-       115
+       108
       ],
       [
        "FREMANTLE",
-       106
+       101
       ],
       [
        "HOBART",
-       131
+       124
       ],
       [
        "MELBOURNE",
-       112
-      ],
-      [
-       "PERTH",
-       135
-      ],
-      [
-       "RICHMOND, NSW",
        106
       ],
       [
+       "PERTH",
+       128
+      ],
+      [
+       "RICHMOND, NSW",
+       100
+      ],
+      [
        "SYDNEY",
-       147
+       139
       ],
       [
        "WOOMERA AS",
-       130
+       123
       ],
       [
        "[OTHER]",
-       130
+       123
       ]
      ],
      "AUSTRIA": [
@@ -2836,7 +2836,7 @@
      "AZERBAIJAN": [
       [
        "BAKU",
-       145
+       146
       ],
       [
        "GANJA",
@@ -2896,15 +2896,15 @@
      ],
      "BAHRAIN": [
       [
-       "BAHRAIN",
-       126
-      ],
-      [
        "MANAMA",
        126
       ],
       [
        "NAVAL SUPPORT ACTIVITY BAHRAIN",
+       126
+      ],
+      [
+       "OTHER",
        126
       ],
       [
@@ -3101,111 +3101,111 @@
      "BOSNIA AND HERZEGOVINA": [
       [
        "MIL BASES IN SARAJEVO",
-       108
+       100
       ],
       [
        "MIL BASES NOT IN SARAJEVO",
-       108
+       100
       ],
       [
        "SARAJEVO",
-       108
+       100
       ],
       [
        "[OTHER]",
-       108
+       100
       ]
      ],
      "BOTSWANA": [
       [
        "FRANCISTOWN",
-       72
+       70
       ],
       [
        "GABORONE",
-       70
+       68
       ],
       [
        "KASANE",
-       88
+       85
       ],
       [
        "MAUN",
-       69
+       66
       ],
       [
        "SELEBI PHIKWE",
-       63
+       61
       ],
       [
        "SEROWE",
-       70
+       67
       ],
       [
        "[OTHER]",
-       63
+       61
       ]
      ],
      "BRAZIL": [
       [
        "BELEM",
-       113
+       99
       ],
       [
        "BELO HORIZONTE",
-       106
+       93
       ],
       [
        "BRASILIA",
-       125
+       110
       ],
       [
        "FORTALEZA",
-       119
+       104
       ],
       [
        "GOIANIA",
-       114
+       103
       ],
       [
        "MANAUS",
-       140
+       122
       ],
       [
        "NATAL",
-       107
+       93
       ],
       [
        "PORTO ALEGRE",
-       107
+       94
       ],
       [
        "PORTO VELHO",
-       114
+       103
       ],
       [
        "RECIFE, PERNAMBUCO",
-       108
+       94
       ],
       [
        "RIO DE JANEIRO",
-       126
+       113
       ],
       [
        "SALVADOR DA BAHIA",
-       123
+       111
       ],
       [
        "SAO PAULO",
-       137
+       123
       ],
       [
        "VIRACOPOS AIRPORT",
-       137
+       123
       ],
       [
        "[OTHER]",
-       114
+       103
       ]
      ],
      "BRUNEI": [
@@ -3351,11 +3351,11 @@
      "CANADA": [
       [
        "CALGARY",
-       169
+       162
       ],
       [
        "DARTMOUTH",
-       146
+       142
       ],
       [
        "DURHAM",
@@ -3367,7 +3367,7 @@
       ],
       [
        "EDMONTON",
-       133
+       128
       ],
       [
        "ETOBICOKE",
@@ -3383,15 +3383,15 @@
       ],
       [
        "GANDER, NEWFOUNDLAND",
-       132
+       127
       ],
       [
        "GOOSE BAY",
-       106
+       102
       ],
       [
        "HALIFAX",
-       146
+       142
       ],
       [
        "HALTON",
@@ -3404,7 +3404,7 @@
       ],
       [
        "LONDON, ONTARIO",
-       121
+       116
       ],
       [
        "MONCTON",
@@ -3412,19 +3412,19 @@
       ],
       [
        "MONTREAL",
-       154
+       153
       ],
       [
        "NANOOSE BAY",
-       90
+       87
       ],
       [
        "NIAGARA FALLS, ONTARIO",
-       129
+       124
       ],
       [
        "NIAGARA-ON-THE-LAKE, ONTARIO",
-       129
+       124
       ],
       [
        "NORTH YORK",
@@ -3432,7 +3432,7 @@
       ],
       [
        "OTTAWA",
-       128
+       124
       ],
       [
        "PEEL",
@@ -3440,12 +3440,12 @@
       ],
       [
        "PRINCE EDWARD ISLAND",
-       121,
-       136
+       116,
+       131
       ],
       [
        "QUEBEC",
-       144
+       139
       ],
       [
        "REGINA, SASKATCHEWAN",
@@ -3453,7 +3453,7 @@
       ],
       [
        "RICHMOND",
-       117
+       113
       ],
       [
        "SASKATOON, SASKATCHEWAN",
@@ -3461,11 +3461,11 @@
       ],
       [
        "SIDNEY",
-       97
+       94
       ],
       [
        "ST. CATHERINES, ONTARIO",
-       129
+       124
       ],
       [
        "ST. JOHN'S, NEWFOUNDLAND",
@@ -3492,15 +3492,15 @@
       ],
       [
        "WHITEHORSE, YUKON",
-       93
+       121
       ],
       [
        "WINNIPEG",
-       142
+       137
       ],
       [
        "YELLOWKNIFE",
-       93
+       89
       ],
       [
        "YORK & SCARBOROUGH",
@@ -3512,7 +3512,7 @@
       ],
       [
        "[OTHER]",
-       120
+       122
       ]
      ],
      "CAYMAN ISLANDS": [
@@ -3563,10 +3563,6 @@
       ]
      ],
      "CHINA": [
-      [
-       "2026 CANTON TRADE FAIR (GUANGZHOU)",
-       157
-      ],
       [
        "BEIJING",
        147
@@ -3657,10 +3653,6 @@
        100
       ],
       [
-       "SHENZHEN (AELW)",
-       151
-      ],
-      [
        "SHENZHEN",
        151
       ],
@@ -3706,39 +3698,39 @@
      "COLOMBIA": [
       [
        "BARRANQUILLA",
-       113
+       111
       ],
       [
        "BOGOTA",
-       193
+       185
       ],
       [
        "BUCARAMANGA",
-       165
+       156
       ],
       [
        "BUENAVENTURA",
-       115
+       105
       ],
       [
        "CALI",
-       150
+       143
       ],
       [
        "CARTAGENA",
-       190
+       181
       ],
       [
        "CUCUTA",
-       123
+       115
       ],
       [
        "MEDELLIN",
-       125
+       122
       ],
       [
        "PASTO",
-       104
+       98
       ],
       [
        "SAN ANDRES",
@@ -3746,19 +3738,19 @@
       ],
       [
        "SAN JOSE DEL GUAVIARE",
-       103
+       97
       ],
       [
        "SANTA MARTA",
-       153
+       145
       ],
       [
        "TUMACO",
-       105
+       98
       ],
       [
        "[OTHER]",
-       103
+       97
       ]
      ],
      "COMOROS": [
@@ -4131,15 +4123,15 @@
      "ESWATINI": [
       [
        "EZULWINI",
-       60
+       57
       ],
       [
        "MANZINI",
-       60
+       57
       ],
       [
        "MBABANE",
-       60
+       57
       ],
       [
        "[OTHER]",
@@ -4148,12 +4140,16 @@
      ],
      "ETHIOPIA": [
       [
+       "ADDIS ABABA (AFRICAN UNION ASSEMBLY SUMMIT)",
+       123
+      ],
+      [
        "ADDIS ABABA",
-       134
+       123
       ],
       [
        "[OTHER]",
-       61
+       81
       ]
      ],
      "FALKLAND ISLANDS (ISLAS MALVINAS)": [
@@ -4171,7 +4167,7 @@
      "FIJI": [
       [
        "KOROLEVU",
-       74
+       70
       ],
       [
        "NADI",
@@ -4183,15 +4179,15 @@
       ],
       [
        "SIGATOKA",
-       78
+       75
       ],
       [
        "SUVA",
-       122
+       117
       ],
       [
        "[OTHER]",
-       122
+       117
       ]
      ],
      "FINLAND": [
@@ -4337,23 +4333,23 @@
      "GERMANY": [
       [
        "ANDERSON BARRACKS",
-       135
+       129
       ],
       [
        "ANSBACH - US ARMY GARRISON",
-       133
+       126
       ],
       [
        "BAD KREUZNACH MILITARY COMMUNITIES",
-       133
+       126
       ],
       [
        "BARTON BARRACKS",
-       133
+       126
       ],
       [
        "BAUMHOLDER MILITARY COMMUNITIES",
-       133
+       126
       ],
       [
        "BERLIN",
@@ -4361,15 +4357,15 @@
       ],
       [
        "BOEBLINGEN",
-       136
+       130
       ],
       [
        "BONAMES",
-       133
+       128
       ],
       [
        "BONN",
-       133
+       126
       ],
       [
        "BREMEN",
@@ -4377,11 +4373,11 @@
       ],
       [
        "BUCHEL AB",
-       133
+       126
       ],
       [
        "CLAY KASERNE",
-       132
+       126
       ],
       [
        "COLOGNE",
@@ -4393,31 +4389,31 @@
       ],
       [
        "DUSSELDORF",
-       138
+       133
       ],
       [
        "ECHTERDINGEN (STUTTGART ARMY AIRFLD",
-       136
+       130
       ],
       [
        "ECHTERDINGEN",
-       136
+       130
       ],
       [
        "ERFURT",
-       144
+       138
       ],
       [
        "ESCHBORN",
-       133
+       128
       ],
       [
        "ESSLINGEN",
-       136
+       130
       ],
       [
-       "FRANKFURT AM MAIN",
-       133
+       "FRANKFURT",
+       128
       ],
       [
        "GARMISCH - US ARMY GARRISON",
@@ -4429,11 +4425,11 @@
       ],
       [
        "GEILENKIRCHEN AB",
-       133
+       126
       ],
       [
        "GRAFENWOEHR - US ARMY GARRISON",
-       133
+       126
       ],
       [
        "HAMBURG",
@@ -4445,59 +4441,59 @@
       ],
       [
        "HEIDELBERG",
-       144
+       138
       ],
       [
        "HERONGEN",
-       138
+       133
       ],
       [
        "HOECHST",
-       133
+       128
       ],
       [
        "HOHENFELS - US ARMY GARRISON",
-       133
+       126
       ],
       [
        "KAISERSLAUTERN MILITARY COMMUNITY",
-       133
+       126
       ],
       [
        "KALKAR",
-       138
+       133
       ],
       [
        "KAPAUN AS",
-       133
+       126
       ],
       [
        "KAPAUN NCO ACADEMY",
-       133
+       126
       ],
       [
        "KATTERBACH KASERNE",
-       133
+       126
       ],
       [
        "KELLEY BARRACKS (STUTTGART)",
-       136
+       130
       ],
       [
        "KOENIGSWINTER",
-       133
+       126
       ],
       [
        "KORNWESTHEIM",
-       136
+       130
       ],
       [
        "LANDSTUHL REGIONAL MEDICAL CENTER",
-       133
+       126
       ],
       [
        "LANDSTUHL",
-       133
+       126
       ],
       [
        "LEIPZIG",
@@ -4505,19 +4501,19 @@
       ],
       [
        "LUDWIGSBURG",
-       136
+       130
       ],
       [
        "MAINZ",
-       135
+       129
       ],
       [
        "MOEHRINGEN/STUTTGART",
-       136
+       130
       ],
       [
        "MOENCHEN-GLADBACH",
-       138
+       133
       ],
       [
        "MUNICH",
@@ -4525,7 +4521,7 @@
       ],
       [
        "NELLINGEN",
-       136
+       130
       ],
       [
        "OBERAMMERGAU",
@@ -4533,91 +4529,91 @@
       ],
       [
        "OFFENBACH",
-       133
+       128
       ],
       [
        "PANZER KASERNE/BOEBLINGEN",
-       136
+       130
       ],
       [
        "PANZER KASERNE/STUTTGART",
-       136
+       130
       ],
       [
        "PATCH BARRACKS",
-       136
+       130
       ],
       [
        "PATCH KASERNE",
-       136
+       130
       ],
       [
        "RAMSTEIN AB",
-       133
+       126
       ],
       [
        "ROBINSON BARRACKS",
-       136
+       130
       ],
       [
        "ROEDELHEIM",
-       133
+       128
       ],
       [
        "SCHWETZINGEN MILITARY ACTIVITIES",
-       144
-      ],
-      [
-       "SEMBACH KASERNE",
-       133
-      ],
-      [
-       "SINDELFINGEN",
-       136
-      ],
-      [
-       "SPANGDAHLEM AB",
-       133
-      ],
-      [
-       "STORCK BARRACKS",
-       133
-      ],
-      [
-       "STUTTGART",
-       136
-      ],
-      [
-       "TUEBINGEN",
-       136
-      ],
-      [
-       "TWISTEDEN",
        138
       ],
       [
+       "SEMBACH KASERNE",
+       126
+      ],
+      [
+       "SINDELFINGEN",
+       130
+      ],
+      [
+       "SPANGDAHLEM AB",
+       126
+      ],
+      [
+       "STORCK BARRACKS",
+       126
+      ],
+      [
+       "STUTTGART",
+       130
+      ],
+      [
+       "TUEBINGEN",
+       130
+      ],
+      [
+       "TWISTEDEN",
+       133
+      ],
+      [
        "VAIHINGEN/STUTTGART",
-       136
+       130
       ],
       [
        "VILSECK - US ARMY GARRISON",
-       133
+       126
       ],
       [
        "VOGELWEH",
-       133
+       126
       ],
       [
        "WIESBADEN",
-       132
+       126
       ],
       [
        "ZUFFENHAUSEN/STUTTGART",
-       136
+       130
       ],
       [
        "[OTHER]",
-       133
+       126
       ]
      ],
      "GHANA": [
@@ -4756,7 +4752,7 @@
      "GUINEA-BISSAU": [
       [
        "BISSAU",
-       80
+       77
       ],
       [
        "[OTHER]",
@@ -4786,7 +4782,7 @@
      "HAITI": [
       [
        "CAP HAITIEN",
-       91
+       100
       ],
       [
        "JACMEL",
@@ -5030,8 +5026,8 @@
       ],
       [
        "MUMBAI",
-       104,
-       111
+       107,
+       114
       ],
       [
        "NEW DELHI",
@@ -5169,7 +5165,7 @@
       ],
       [
        "EN BOQEQ",
-       168
+       158
       ],
       [
        "HAIFA",
@@ -5177,27 +5173,27 @@
       ],
       [
        "HERZLIYA-PITUACH",
-       209
+       196
       ],
       [
        "JERUSALEM",
-       198
+       187
       ],
       [
        "SEDOM",
-       168
+       158
       ],
       [
        "TEL AVIV",
-       219
+       206
       ],
       [
        "TIBERIAS",
-       190
+       180
       ],
       [
        "[OTHER]",
-       190
+       180
       ]
      ],
      "ITALY": [
@@ -5665,8 +5661,8 @@
       ],
       [
        "SAPPORO",
-       114,
-       138
+       118,
+       147
       ],
       [
        "SASEBO US FLT ACTIVITIES",
@@ -5873,11 +5869,11 @@
       ],
       [
        "KIRIBATI",
-       71
+       67
       ],
       [
        "[OTHER]",
-       42
+       40
       ]
      ],
      "KOREA, SOUTH": [
@@ -6139,7 +6135,7 @@
      "LESOTHO": [
       [
        "MASERU",
-       70
+       67
       ],
       [
        "[OTHER]",
@@ -6392,7 +6388,7 @@
      "MEXICO": [
       [
        "ACAPULCO",
-       148
+       145
       ],
       [
        "CABO SAN LUCAS",
@@ -6400,7 +6396,7 @@
       ],
       [
        "CAMPECHE",
-       77
+       76
       ],
       [
        "CANCUN",
@@ -6408,11 +6404,11 @@
       ],
       [
        "CHIHUAHUA",
-       92
+       90
       ],
       [
        "CIUDAD JUAREZ",
-       90
+       88
       ],
       [
        "CIUDAD VICTORIA",
@@ -6424,15 +6420,15 @@
       ],
       [
        "COZUMEL",
-       105
+       103
       ],
       [
        "CUERNAVACA",
-       107
+       103
       ],
       [
        "CULIACAN",
-       123
+       120
       ],
       [
        "ENSENADA",
@@ -6440,11 +6436,11 @@
       ],
       [
        "GUADALAJARA",
-       126
+       123
       ],
       [
        "HERMOSILLO",
-       122
+       118
       ],
       [
        "HUATULCO",
@@ -6452,7 +6448,7 @@
       ],
       [
        "IXTAPA ZIHUATANEJO",
-       122
+       118
       ],
       [
        "LA PAZ",
@@ -6460,16 +6456,16 @@
       ],
       [
        "MANZANILLO",
-       108,
-       114
+       104,
+       110
       ],
       [
        "MATAMOROS",
-       90
+       87
       ],
       [
        "MAZATLAN",
-       127
+       124
       ],
       [
        "MERIDA",
@@ -6481,27 +6477,27 @@
       ],
       [
        "MEXICO CITY, D.F.",
-       132
+       127
       ],
       [
        "MONTERREY",
-       153
+       148
       ],
       [
        "MORELIA",
-       102
+       98
       ],
       [
        "NOGALES",
-       93
+       90
       ],
       [
        "NUEVO LAREDO",
-       101
+       98
       ],
       [
        "OAXACA",
-       104
+       100
       ],
       [
        "PLAYA DEL CARMEN, QUINTANA ROO",
@@ -6509,7 +6505,7 @@
       ],
       [
        "PUEBLA",
-       107
+       103
       ],
       [
        "PUERTO PENASCO",
@@ -6517,23 +6513,23 @@
       ],
       [
        "PUERTO VALLARTA",
-       129
+       125
       ],
       [
        "QUERETARO",
-       128
+       124
       ],
       [
        "SAN CARLOS",
-       96
+       93
       ],
       [
        "SAN LUIS POTOSI",
-       102
+       99
       ],
       [
        "SAN MIGUEL DE ALLENDE",
-       128
+       124
       ],
       [
        "TAPACHULA",
@@ -6541,7 +6537,7 @@
       ],
       [
        "TIJUANA",
-       105
+       102
       ],
       [
        "VALLE DEL BRAVO",
@@ -6553,11 +6549,11 @@
       ],
       [
        "ZACATECAS",
-       90
+       87
       ],
       [
        "[OTHER]",
-       115
+       112
       ]
      ],
      "MICRONESIA, FEDERATED STATES OF": [
@@ -6702,23 +6698,23 @@
      "NAMIBIA": [
       [
        "ETOSHA",
-       71
+       69
       ],
       [
        "OPUWO",
-       76
+       73
       ],
       [
        "WALVIS BAY",
-       80
+       78
       ],
       [
        "WINDHOEK",
-       91
+       88
       ],
       [
        "[OTHER]",
-       74
+       71
       ]
      ],
      "NAURU": [
@@ -7142,7 +7138,7 @@
      "PARAGUAY": [
       [
        "ASUNCION",
-       105
+       100
       ],
       [
        "CIUDAD DEL ESTE",
@@ -7169,6 +7165,10 @@
       [
        "PARACAS",
        112
+      ],
+      [
+       "[OTHER] - PERUMIN 38",
+       95
       ],
       [
        "[OTHER]",
@@ -7217,10 +7217,6 @@
        84
       ],
       [
-       "MANILA (ASEAN LEADERS\u0393\u00c7\u00d6 SUMMIT)",
-       84
-      ],
-      [
        "MANILA",
        84
       ],
@@ -7236,51 +7232,51 @@
      "POLAND": [
       [
        "GDANSK",
-       92
+       86
       ],
       [
        "GDYNIA",
-       92
+       86
       ],
       [
        "GNIEZNO",
-       98
+       93
       ],
       [
        "KATOWICE",
-       124
+       116
       ],
       [
        "KRAKOW",
-       125
+       118
       ],
       [
        "POWIDZ",
-       98
+       93
       ],
       [
        "POZNAN",
-       98
+       93
       ],
       [
        "RZESZOW",
-       104
+       99
       ],
       [
        "SOPOT",
-       92
+       86
       ],
       [
        "WARSAW",
-       104
+       98
       ],
       [
        "WROCLAW",
-       137
+       129
       ],
       [
        "[OTHER]",
-       85
+       80
       ]
      ],
      "PORTUGAL": [
@@ -7606,7 +7602,7 @@
       ],
       [
        "MBOUR",
-       100
+       97
       ],
       [
        "[OTHER]",
@@ -7614,6 +7610,10 @@
       ]
      ],
      "SERBIA": [
+      [
+       "BELGRADE (PLAY FOR HUMANITY)",
+       97
+      ],
       [
        "BELGRADE",
        97
@@ -7646,10 +7646,6 @@
      "SINGAPORE": [
       [
        "SEMBAWANG BASE",
-       162
-      ],
-      [
-       "SINGAPORE (SICW)",
        162
       ],
       [
@@ -7726,31 +7722,31 @@
       ],
       [
        "CAPE TOWN",
-       92
+       89
       ],
       [
        "DURBAN",
-       95
+       92
       ],
       [
        "JOHANNESBURG",
-       90
-      ],
-      [
-       "PRETORIA",
        87
       ],
       [
+       "PRETORIA",
+       85
+      ],
+      [
        "STELLENBOSCH",
-       80
+       77
       ],
       [
        "SUN CITY",
-       54
+       52
       ],
       [
        "[OTHER]",
-       59
+       56
       ]
      ],
      "SOUTH SUDAN": [
@@ -8156,57 +8152,57 @@
      "TUNISIA": [
       [
        "CARTHAGE",
-       118
+       116
       ],
       [
        "GAMMARTH",
-       118
+       116
       ],
       [
        "HAMMAMET",
-       94
+       91
       ],
       [
        "JERBA",
-       89
+       87
       ],
       [
        "LAMARSA",
-       118
+       116
       ],
       [
        "MONASTIR",
-       94
+       92
       ],
       [
        "SOUSSE",
-       110
+       107
       ],
       [
        "TABARKA",
-       131
+       128
       ],
       [
        "TAMERZA",
-       94
+       91
       ],
       [
        "TOZEUR",
-       98
+       95
       ],
       [
        "TUNIS",
-       118
+       116
       ],
       [
        "[OTHER]",
-       94
+       91
       ]
      ],
      "TURKEY": [
       [
        "ADANA-INCIRLIK",
-       79
+       77
       ],
       [
        "ANKARA",
@@ -8226,7 +8222,7 @@
       ],
       [
        "INCIRLIK AIR BASE",
-       79
+       77
       ],
       [
        "ISTANBUL",
@@ -8271,23 +8267,23 @@
      "UGANDA": [
       [
        "ENTEBBE",
-       70
-      ],
-      [
-       "FORT PORTAL",
-       61
-      ],
-      [
-       "GULU",
-       52
-      ],
-      [
-       "JINJA",
        68
       ],
       [
+       "FORT PORTAL",
+       59
+      ],
+      [
+       "GULU",
+       51
+      ],
+      [
+       "JINJA",
+       66
+      ],
+      [
        "KAMPALA",
-       92
+       90
       ],
       [
        "KIDEPO NATIONAL PARK",
@@ -8299,7 +8295,7 @@
       ],
       [
        "MBARARA",
-       54
+       53
       ],
       [
        "MURCHISON FALLS NATIONAL PARK",
@@ -8311,7 +8307,7 @@
       ],
       [
        "[OTHER]",
-       52
+       51
       ]
      ],
      "UKRAINE": [
@@ -8764,7 +8760,7 @@
      "VIRGIN ISLANDS (U.S.)": [
       [
        "ST. CROIX",
-       115
+       138
       ],
       [
        "ST. JOHN",
@@ -8791,7 +8787,7 @@
      "WALLIS AND FUTUNA": [
       [
        "WALLIS AND FUTUNA",
-       137
+       130
       ]
      ],
      "YEMEN": [
