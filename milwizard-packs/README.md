@@ -42,20 +42,24 @@ Both updaters are ported from Drill Wizard unchanged and are fail-closed: a bad 
 3. Set `effective.military_pay_start` to the date the new tables take effect.
 4. Commit to `main`. Pages redeploys in about a minute and the app picks it up on its next check.
 
-## Publishing the FY2027 CONUS per diem table
+## Publishing the CONUS per diem table (annual, 1 October)
 
-**Due 1 October 2026.** GSA sets continental per diem once a year, effective 1 October
-(5 U.S.C. 5702, 41 CFR 301-11.6; the Joint Travel Regulations adopt it at 0203). The app
-carries FY2026 compiled into the binary and reads `conus_mie` from this pack when the pack's
-copy is newer, so the new edition can ship here instead of waiting for a store release. The
-TSP price and OCONUS per diem workflows run themselves; this one is annual and manual.
+GSA sets continental per diem once a year, effective 1 October (5 U.S.C. 5702, 41 CFR
+301-11.6; the Joint Travel Regulations adopt it at 0203). The app reads `conus_mie` from this
+pack when the pack's copy is newer than the one compiled into the binary, so a new edition
+ships here without a store release. The TSP price and OCONUS per diem workflows run
+themselves; this one is annual and manual.
 
-The app accepts a pack table only when every one of these holds, so check them before pushing:
+**FY2027 is published** (2026-12-17, from GSA's `FY2027_PerDiemRates_Validated090126.xlsx`):
+standard lodging $113, standard M&IE $68, 295 non-standard areas in 48 states. **FY2028 is due
+1 October 2027.**
+
+The app accepts a pack table only when every one of these holds:
 
 | Field | Requirement |
 | --- | --- |
 | `as_of` | `YYYY-MM-DD`, and on or after the compiled table's date (`2025-10-01`) |
-| `fy` | a string, e.g. `"FY2027"` |
+| `fy` | a string, e.g. `"FY2028"` |
 | `std` | a positive number: the standard M&IE rate |
 | `std_lodging` | the standard lodging rate; the PCS and TDY cards default to it |
 | `states` | an object of at least 40 state keys, each an array of `[city, county, mie]` |
@@ -64,20 +68,25 @@ Anything malformed or older is ignored and the compiled table keeps serving, so 
 degrades to the previous edition rather than leaving the app without rates. The app's Rates
 tab flags the row as overdue on its own once the edition rolls.
 
-To publish: take the current rates from the GSA per diem master file at gsa.gov/perdiem,
-build the block in the shape above, write it into `packs[0].conus_mie` in `latest.json`, set
-that pack's `generated` and the document's `generated` to today, and commit to `main`. Pages
-redeploys in about a minute and the app picks it up on its next check.
+To publish:
+
+1. Download the new rates workbook from GSA's per diem rate files page
+   (gsa.gov/travel/per-diem-rates/per-diem-rate-files).
+2. `python3 -I scripts/conus_rates.py <workbook.xlsx> FY2028 2027-10-01 conus.json`
+3. Write `conus.json` into `packs[0].conus_mie` in `latest.json`, set that pack's `generated`
+   and the document's `generated` to today, and serialise with `json.dumps(doc, indent=1)`
+   (ASCII, trailing newline) so the diff shows only the table.
+4. Commit to `main`. Pages redeploys in about a minute and the app picks it up on its next check.
 
 ## Rate calendar
 
 | Table | Rolls |
 | --- | --- |
 | Basic pay, BAS, DLA, TLE, TSP limits, FICA wage base | 1 January |
-| CONUS per diem (GSA) | 1 October (compiled into the binary; needs a store release) |
+| CONUS per diem (GSA) | 1 October (this pack, by hand: `scripts/conus_rates.py`) |
 | OCONUS per diem (DTMO) | monthly (this pack) |
 | TSP share prices | daily (this pack) |
 
-Locality BAH, the ZIP to MHA map, CONUS per diem and the state-tax table are compiled into the binary and still need a store release; the app's rate freshness panel says so.
+Locality BAH, the ZIP to MHA map and the state-tax table are compiled into the binary and still need a store release; the app's rate freshness panel says so.
 
 © 2026 Ephemeris Labs LLC
