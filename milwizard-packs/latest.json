@@ -1,12 +1,12 @@
 {
  "schema_version": 3,
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "note": "Mil Wizard rate packs. Served to the app at DATA_PACK_URL. See README.md.",
  "packs": [
   {
    "pack_id": "2026",
    "schema_version": 3,
-   "generated": "2026-12-16",
+   "generated": "2026-12-17",
    "effective": {
     "military_pay_start": "2026-01-01"
    },
@@ -8861,10 +8861,11 @@
     }
    },
    "conus_mie": {
-    "as_of": "2025-10-01",
-    "fy": "FY2026",
+    "as_of": "2026-10-01",
+    "fy": "FY2027",
     "std": 68,
-    "source": "GSA FY2026 CONUS per diem master rates file (gsa.gov), eff. 01 Oct 2025",
+    "std_lodging": 113,
+    "source": "GSA FY2027 CONUS per diem rates file (gsa.gov), eff. 2026-10-01",
     "states": {
      "AL": [
       [
@@ -9392,7 +9393,7 @@
        86
       ],
       [
-       "Oak Brook Terrace",
+       "Oakbrook Terrace",
        "DuPage",
        80
       ]
@@ -9768,7 +9769,7 @@
       ],
       [
        "Conway",
-       "Caroll",
+       "Carroll",
        80
       ],
       [
@@ -10057,11 +10058,6 @@
       ]
      ],
      "PA": [
-      [
-       "Allentown / Easton / Bethlehem",
-       "Lehigh / Northampton",
-       74
-      ],
       [
        "Bucks",
        "Bucks",
